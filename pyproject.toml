@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "n94-8gb-5"
+version = "0.1.0"
+description = "Create a patched iOS 5.0 (9A334) IPSW for the 8GB iPhone 4S, for Legacy iOS Kit."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["cryptography>=41.0"]
+
+[project.scripts]
+n94-8gb-5 = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
